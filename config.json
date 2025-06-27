@@ -25,7 +25,7 @@
     ],
     "solutions": [
         {
-            "name": "solution.cc",
+            "name": "solution.cpp",
             "language": "cpp11",
             "type": "MCS"
         }
