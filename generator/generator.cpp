@@ -10,7 +10,7 @@ int main(int argc,char** argv)
     
     t=atoi(argv[1]);
     
-    if(t==1) cout<<"6 2";
+    if(t==1) cout<<"6 2\n";
     else if(t==2) cout<<"2025 6";
     else if(t==3) cout<<"2 1";
     else if(t==4) cout<<"50393664955351681 23";
