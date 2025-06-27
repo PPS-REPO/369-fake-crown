@@ -34,7 +34,7 @@
         {
             "name": "generator.cpp",
             "language": "cpp11",
-            "alias": "random_cc"
+            "alias": "Test"
         }
     ],
     "subtask_group": [],
