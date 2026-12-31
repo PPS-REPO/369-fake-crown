@@ -5,6 +5,8 @@
     "checker_language": "cpp11",
     "validator": "",
     "validator_language": "",
+    "interactor": "",
+    "interactor_language": "",
     "subtask": false,
     "limits": {
         "time": 1000,
@@ -147,9 +149,10 @@
             "only_deploy": false
         }
     ],
+    "manual_example": null,
     "versions": {
         "config": 1,
         "repository": 1
     },
-    "deploy_uuid": "d11b6883-ccc2-4da0-8a2f-9d2a4ba2a3d7"
+    "deploy_uuid": "926e0f5c-7b63-4f16-b128-26733c8627e7"
 }
